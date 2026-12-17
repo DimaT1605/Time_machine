@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <header class="astrahan">
+    <meta charset="UTF-8">
+    <title>Астрахань</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            line-height: 1.6;
+            color: #202122;
+            padding: 20px 40px;
+        }
+
+h1 {
+    font-size: 28px;
+    border-bottom: 1px solid #a2a9b1;
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-size: 22px;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+.wiki-image-box {
+    float: right;
+    width: 320px;
+    margin: 0 0 15px 20px;
+    padding: 3px;
+    border: 1px solid #c8ccd1;
+    background-color: #f8f9fa;
+}
+
+.wiki-image-box img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.caption {
+    font-size: 13px;
+    color: #202122;
+    padding: 4px;
+    line-height: 1.3;
+}
+    </style>
+</head>
+<body>
+
+    <p><a href="{{ url_for('index') }}">← Вернуться на главную</a></p>
+
+    <h1>Астраханская область</h1>
+    <h2>Астрахань</h2>
+
+    <div class="wiki-image-box">
+        <img src="{{ url_for('static', filename='Astrahan_gerb.png') }}" alt="">
+        <div class="caption">
+            Герб города
+        </div>
+    </div>
+
+    <p>
+        Астрахань через сто лет после начала её регулярных наблюдений жила в другом режиме: 1920-е и начало 1930-х — самое холодное десятилетие за всю instrumentalную историю города, с настоящими морозами ниже −30 °C. И одновременно — десятилетие страшной засухи 1921 года.
+    </p>
+
+    <p>
+        Метеонаблюдения в Астрахани ведутся с 1837 года, и на этом длинном ряду период 1927–1936 годов оказался самым холодным: средняя годовая температура составляла всего +8,9 °C против +11,9 °C в самом тёплом десятилетии 2017–2022 годов и современной нормы +10,5 °C. В первой половине XX века морозы ниже −30 °C отмечались в 1925 и 1929 годах (а затем ещё в 1935-м и 1940-м). Самым холодным месяцем оставался февраль.
+    </p>
+
+    <p>
+        В первой половине XX века морозы ниже −30 °C отмечались в 1925 и 1929 годах (а затем ещё в 1935-м и 1940-м). Самым холодным месяцем оставался февраль.
+    </p>
+
+</body>
+    </header>
+</html>

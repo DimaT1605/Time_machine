@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <header class="moscow">
+    <meta charset="UTF-8">
+    <title>Москва</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            line-height: 1.6;
+            color: #202122;
+            padding: 20px 40px;
+        }
+
+h1 {
+    font-size: 28px;
+    border-bottom: 1px solid #a2a9b1;
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-size: 22px;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+.wiki-image-box {
+    float: right;
+    width: 320px;
+    margin: 0 0 15px 20px;
+    padding: 3px;
+    border: 1px solid #c8ccd1;
+    background-color: #f8f9fa;
+}
+
+.wiki-image-box img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.caption {
+    font-size: 13px;
+    color: #202122;
+    padding: 4px;
+    line-height: 1.3;
+}
+    </style>
+</head>
+<body>
+
+    <p><a href="{{ url_for('index') }}">← Вернуться на главную</a></p>
+
+    <h1>Московская область</h1>
+    <h2>Москва</h2>
+
+    <div class="wiki-image-box">
+        <img src="{{ url_for('static', filename='moscow_gerb.png') }}" alt="">
+        <div class="caption">
+            Герб города
+        </div>
+    </div>
+
+    <p>
+        Сто лет назад Москва жила в совсем другом климатическом режиме: десятилетие 1920–1929 годов — это ещё «доклиматическая норма» XX века, заметно более холодная зима, более континентальный годовой ход и при этом несколько выдающихся засух.
+    </p>
+
+    <p>
+        Морозы −30 °C были вполне типичным явлением, а не экзотикой, как сегодня. Февраль конца 1920-х и начала 1930-х стабильно бывал холоднее января: например, в 1931-м средняя температура февраля −15,1 °C, в 1932-м — −14,8 °C.
+    </p>
+
+    <p>
+        С начала XX века в Москве идёт устойчивое потепление (около 0,01 °C в год), которое сильнее всего проявилось в зимние и весенние месяцы. Январи за всю историю наблюдений потеплели на 5 градусов, а климат стал менее континентальным — разница между летним зноем и зимним морозом сглаживается в основном за счёт мягких зим. Летом и в начале осени вековых изменений почти нет: июльское тепло 1920-х по цифрам мало отличалось от нынешнего.
+    </p>
+
+</body>
+    </header>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <header class="uliyanovsk">
+    <meta charset="UTF-8">
+    <title>Ульяновск</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            line-height: 1.6;
+            color: #202122;
+            padding: 20px 40px;
+        }
+
+h1 {
+    font-size: 28px;
+    border-bottom: 1px solid #a2a9b1;
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-size: 22px;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+.wiki-image-box {
+    float: right;
+    width: 320px;
+    margin: 0 0 15px 20px;
+    padding: 3px;
+    border: 1px solid #c8ccd1;
+    background-color: #f8f9fa;
+}
+
+.wiki-image-box img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.caption {
+    font-size: 13px;
+    color: #202122;
+    padding: 4px;
+    line-height: 1.3;
+}
+    </style>
+</head>
+<body>
+
+    <p><a href="{{ url_for('index') }}">← Вернуться на главную</a></p>
+
+    <h1>Ульяновская область</h1>
+    <h2>Ульяновск</h2>
+
+    <div class="wiki-image-box">
+        <img src="{{ url_for('static', filename='uliyanovsk_gerb.png') }}" alt="uliyanovsk_gerb">
+        <div class="caption">
+            Герб города
+        </div>
+    </div>
+
+    <p>
+        Ульяновск — а тогда ещё Симбирск — сто лет назад жил в климате заметно суровее нынешнего: средний январь длинного ряда наблюдений был на 2–3 градуса холоднее современного, а само десятилетие вошло в историю города не морозами, а великой засухой и голодом 1921 года.
+    </p>
+
+    <p>
+        По длинному ряду 1877–2000 годов средний январь в Ульяновске составлял −12,8 °C, а самый холодный месяц года был именно январь. Сейчас картина другая: среднегодовая температура города +5,0 °C, самый холодный месяц — уже февраль (−10,4 °C), а июль в среднем +20,2 °C.
+    </p>
+
+    <p>
+        Морозы той эпохи били рекорды, которые держатся до сих пор: 13 февраля 1930 года в Ульяновске было −41 °C, а 22 января 1942 года — почти −50 °C, это абсолютный минимум города. При этом по типу климат не изменился — умеренно континентальный, с умеренно жарким летом и умеренно-морозной зимой, около 470 мм осадков в год.
+    </p>
+
+    <p>
+        Симбирянин 1926 года жил в городе с более морозной зимой и тем же по теплу летом, а само десятилетие запомнилось не погодными рекордами, а засухой 1921 года — одной из самых тяжёлых климатических катастроф в истории края.
+    </p>
+
+</body>
+    </header>
+</html>

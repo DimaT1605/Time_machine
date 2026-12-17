@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Климат городов</title>
+    <!-- Подключение CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <!-- БЛОК С ФОНОВОЙ КАРТИНКОЙ (HERO) ПЕРЕНЕСЕН СЮДА -->
+    <header class="hero">
+        <h1>Добро пожаловать на наш сайт</h1>
+    </header>
+
+    <div class="intro-text">
+        <p>Климат не стоит на месте — он менялся всегда: от ледниковых эпох до тёплых межледниковий, и человек наблюдал эти перемены веками.</p>
+        <p>Но в последние сто лет картина стала особенно заметной — и во многом по-новому.</p>
+    </div>
+
+    <!-- Навигация -->
+    <header class="header">
+      <nav class="header__nav main-nav">
+        <ul class="main-nav__list main-list">
+          <li class="main-list__item list-item">
+            <a class="list-item__link" href="#home">Главная страница</a>
+          </li>
+          <li class="main-list__item list-item">
+            <a class="list-item__link" href="#cities">Города</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="main">
+      <!-- Секция превью -->
+      <section class="main__home home" id="home">
+        <h1 class="home__title">Машина времени</h1>
+        <p class="home__subtitle">Узнай климат своего города в прошлом!</p>
+      </section>
+
+      <!-- Секция городов -->
+      <section class="main__cities cities" id="cities">
+        <h2 class="about__title">Доступные города</h2>
+        <div class="about__info info-block">
+          <p class="info-block__text">На данный момент доступны:</p>
+          <ul>
+            <li>Москва</li>
+            <li>Астрахань</li>
+            <li>Темрюк</li>
+            <li>Петропавловск-Камчатский</li>
+            <li>Иркутск</li>
+            <li>Ростов</li>
+            <li>Ульяновск</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Секция со ссылками -->
+      <section class="main__links links">
+        <h2 class="links_title">Ссылки на города</h2>
+        <p><a href="{{ url_for('temryuk') }}">Темрюк</a></p>
+        <p><a href="{{ url_for('moscow') }}">Москва</a></p>
+        <p><a href="{{ url_for('astrahan') }}">Астрахань</a></p>
+        <p><a href="{{ url_for('irkutsk') }}">Иркутск</a></p>
+        <p><a href="{{ url_for('p_k') }}">Петропавловск-Камчатский</a></p>
+        <p><a href="{{ url_for('rostov') }}">Ростов</a></p>
+        <p><a href="{{ url_for('uliyanovsk') }}">Ульяновск</a></p>
+      </section>
+    </main>
+
+</body>
+</html>
